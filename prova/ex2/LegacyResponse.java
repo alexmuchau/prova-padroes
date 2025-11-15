@@ -2,14 +2,6 @@ package prova.ex2;
 
 import java.util.HashMap;
 
-/**
- * Wrapper for legacy system response format.
- *
- * The legacy system returns data as a HashMap with string keys.
- * This class provides helper methods to access the data.
- *
- * Design Pattern: Adapter Pattern (Adaptee Response)
- */
 public class LegacyResponse {
     private final HashMap<String, Object> data;
 
